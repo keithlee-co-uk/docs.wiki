@@ -9,7 +9,7 @@
 
 
 * **[Docker Swarm](Docker-Swarm)**
-  * [Docker install](Docker-Swarm#docker-install)
+  * [Docker Install](Docker-Swarm#install-docker)
   * [Docker Manager](Docker-Swarm#docker-manager-configuration)
   * [Fix the IP addresses](Docker-Swarm#fix-the-ip-addresses)
   * [Initiate a Swarm](Docker-Swarm#initiate-a-swarm)
