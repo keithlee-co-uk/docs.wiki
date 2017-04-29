@@ -37,7 +37,7 @@ for example
 `pyenv install 3.6.0`
 
 `cd <path to repo>/<project name>`  
-`pvenv local 3.6.0`
+`pyenv local 3.6.0`
 
 #### Exclude the Python Version file from git
 
