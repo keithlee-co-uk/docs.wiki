@@ -1,7 +1,7 @@
 
 ## Machine Installation
 
-* **[Python Development Machine Install](Install/DevelopmentMachineInstall.md)**
+* **[Python Development Machine Install](PythonDevelopmentMachineInstall)**
   * [Installing Python](Install/Install-Python-3.6-on-Debian-for-development.md) (without messing with your Operating System)
   * [Graphical Shell](Install/DevelopmentMachineInstall.md#install-a-graphical-shell)
   * [Browser and plugin](Install/DevelopmentMachineInstall.md#chromium-browser-plugin)
