@@ -1,5 +1,3 @@
-# Python Development Machine Install
-
 Installations are based from a base install of the [netinst](https://www.debian.org/releases/stable/debian-installer/) of [Debian](https://www.debian.org/) 8.5 (Jessie)
 
 ----
@@ -10,7 +8,7 @@ Installations are based from a base install of the [netinst](https://www.debian.
 
 ## Table of Contents
 
-* [Python Environment](Install-Python-3.6-on-Debian-for-development.md)
+* [Python Environment](Python-Environment)
 * [Install a Graphical Shell](#install-a-graphical-shell)
 * [Browser and plugin](#chromium-browser-plugin)
 * [IDE Install](#ide-install)
@@ -20,7 +18,7 @@ Installations are based from a base install of the [netinst](https://www.debian.
 ----
 
 ## Python Environment Install
-[Installing pvenv](CreateVENV.md)
+[Installing pvenv](VENV)
 
 ----
 
@@ -63,4 +61,4 @@ for example
 ----
 
 
-* **[Index Page](../Home)**
+* **[Index Page](Home)**
