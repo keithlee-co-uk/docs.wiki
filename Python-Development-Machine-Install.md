@@ -8,7 +8,7 @@ Installations are based from a base install of the [netinst](https://www.debian.
 
 ## Table of Contents
 
-* [Python Environment](Python-Environment)
+* [Python Environment](VENV)
 * [Install a Graphical Shell](#install-a-graphical-shell)
 * [Browser and plugin](#chromium-browser-plugin)
 * [IDE Install](#ide-install)
