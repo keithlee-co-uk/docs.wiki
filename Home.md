@@ -1,9 +1,5 @@
-# Documentation Index
 
-
-----
-
-## Machine installation
+## Machine Installation
 
 * **[Python Development Machine Install](Install/DevelopmentMachineInstall.md)**
   * [Installing Python](Install/Install-Python-3.6-on-Debian-for-development.md) (without messing with your Operating System)
