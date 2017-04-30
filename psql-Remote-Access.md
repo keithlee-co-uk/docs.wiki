@@ -20,3 +20,7 @@ for example
 
 then restart the database server  
 `sudo service postgresql restart`
+
+## Connecting
+I was then able to connect to a database I created with  
+`psql -U dockeruser -d dockerdb -h postgresql`
