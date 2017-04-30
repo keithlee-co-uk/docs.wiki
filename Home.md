@@ -23,11 +23,13 @@
   * 1 [Version Control](Git-Version-Control)
   * 2 [Virtual Environment(s) for the Project and Python versions](VENV)
 
+* [Pyramid Project Structure](Pyramid-Project-Structure)
+
 
 ## Working with The Pyramid Framework
 
 * [Installing Pyramid](Installing-Pyramid)
-
+* [Pyramid Project Structure](Pyramid-Project-Structure)
 
 
 ## SQLAlchemy
