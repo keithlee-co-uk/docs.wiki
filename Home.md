@@ -22,6 +22,7 @@
 * **[Project Creation](Project-Creation)**
   * 1 [Version Control](Git-Version-Control)
   * 2 [Virtual Environment(s) for the Project and Python versions](VENV)
+  * 3 [Testing Tools](Testing-Tools)
 
 * [Pyramid Project Structure](Pyramid-Project-Structure)
 
