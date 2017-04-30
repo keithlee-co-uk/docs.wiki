@@ -8,9 +8,15 @@ host    all             all             192.168.22.0/24         trust
 ```
 
 ----
-## Alternatively
+## Allow listen address
 
 `sudo vi /etc/postgresql/9.4/main/postgresql.conf`  
 and update the line  
 `listen_addresses='localhost'`  
 with the relevant host IP address
+
+for example  
+`listen_addresses = '192.168.22.6,localhost'`
+
+then restart the database server  
+`sudo service postgresql restart`
