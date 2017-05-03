@@ -52,7 +52,7 @@ The versions show are those that worked for me at the time of writing and were t
 
 
 Also suggested by [Nick T](https://askubuntu.com/users/140640/nick-t) were, but my install seemed to not be relevant for the install of Python 3.6
-* libsqlite3-dev (3.8.7.1-1+deb8u2) - a warning is issued if this is not installed but it is not required for the
+* libsqlite3-dev (3.8.7.1-1+deb8u2) - a warning is issued if this is not installed but it is not required for a succeful compilation. However, several tutorials do use this database.
 * tk-dev
 
 
