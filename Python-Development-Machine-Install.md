@@ -24,6 +24,10 @@ Installations are based from a base install of the [netinst](https://www.debian.
 
 ## Install a Graphical Shell
 
+You may be very happy to work with a pure console environment, if so skip this part.  
+In the future I may get around to developing a vim configuration and vim dotfile repository to install the various helper plugins for vim.  
+For now I use the gnome desktop  
+
   `sudo apt-get install task-gnome-desktop`
 
 
