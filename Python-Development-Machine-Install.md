@@ -1,4 +1,8 @@
-Installations are based from a base install of the [netinst](https://www.debian.org/releases/stable/debian-installer/) of [Debian](https://www.debian.org/) 9 (Stretch)
+Installations are based from a base install of the [netinst](https://www.debian.org/releases/stable/debian-installer/) of [Debian](https://www.debian.org/) 9 (Stretch) I'm using a [VirtualBox](https://www.virtualbox.org/) VM with the guest additions installed.  
+For no specific reason I have given the VM 2GB memory, 2 processors and a 100GB hard drive with dynamically allocated storage.  
+On network adapter1 I use NAT  
+and adapter2 is connected to a VirtualBox Host-only network which I'll use with Docker later.  
+I have a shared folder to my host machine.
 
 ----
 
