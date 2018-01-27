@@ -8,17 +8,13 @@ Installations are based from a base install of the [netinst](https://www.debian.
 
 ## Table of Contents
 
-* [Python Environment](VENV)
 * [Install a Graphical Shell](#install-a-graphical-shell)
 * [Browser and plugin](#chromium-browser-plugin)
 * [IDE Install](#ide-install)
+* [Python Environment](VENV)
 
 
 
-----
-
-## Python Environment Install
-[Installing pvenv](VENV)
 
 ----
 
@@ -60,6 +56,10 @@ for example
 
  `sudo dpkg -i Downloads/wingide6_6.0.4-1_amd64.deb`
 
+----
+
+## Python Environment Install
+[Installing pvenv](VENV)
 
 
 ----
