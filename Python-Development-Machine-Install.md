@@ -1,4 +1,4 @@
-Installations are based from a base install of the [netinst](https://www.debian.org/releases/stable/debian-installer/) of [Debian](https://www.debian.org/) 8.5 (Jessie)
+Installations are based from a base install of the [netinst](https://www.debian.org/releases/stable/debian-installer/) of [Debian](https://www.debian.org/) 9 (Stretch)
 
 ----
 
