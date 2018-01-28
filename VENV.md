@@ -31,6 +31,15 @@ I'm assuming the use of the [bash](https://en.wikipedia.org/wiki/Bash_(Unix_shel
 
 ## Python Versions
 
+### Install pyenv
+
+`git clone https://github.com/pyenv/pyenv.git ~/.pyenv`
+`echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc`
+`echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc`
+`echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.bashrc`
+
+ref: [pyenv#installation](https://github.com/pyenv/pyenv#installation)
+
 `pyenv install <python version you require for your project>`
 
 for example
