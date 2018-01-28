@@ -16,6 +16,7 @@ I have a shared folder to my host machine.
 * [Browser and plugin](#chromium-browser-plugin)
 * [IDE Install](#ide-install)
 * [Python Environment](VENV)
+* [CookieCutter](cookiecutter)
 
 
 
