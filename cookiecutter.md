@@ -4,6 +4,8 @@
 
 `easy_install --user cookiecutter`  
 
+`echo export PATH=$HOME/.local/bin:$PATH >> ~/.bashrc`  
+
 
 ----
 
