@@ -63,7 +63,7 @@ for example
 ----
 
 ## Python Environment Install
-[Installing pvenv](VENV)
+[Installing pyvenv](VENV)
 
 
 ----
